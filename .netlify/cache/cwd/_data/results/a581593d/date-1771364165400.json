@@ -1,0 +1,66 @@
+{
+  "url": "https://ryan-rushing.com/work/giovanni-valderas-for-oak-cliff/",
+  "requestedUrl": "https://ryan-rushing.com/work/giovanni-valderas-for-oak-cliff/",
+  "timestamp": 1771364257125,
+  "ranks": {
+    "hundos": 3,
+    "performance": 3,
+    "accessibility": 5,
+    "cumulative": 3
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 1,
+    "accessibility": 1,
+    "bestPractices": 1,
+    "seo": 0.85,
+    "total": 385
+  },
+  "firstContentfulPaint": 1246.772,
+  "speedIndex": 2192.5677817132114,
+  "largestContentfulPaint": 1498.772,
+  "totalBlockingTime": 41,
+  "cumulativeLayoutShift": 0.018349749763803103,
+  "timeToInteractive": 1498.772,
+  "maxPotentialFirstInputDelay": 91,
+  "timeToFirstByte": 183.37199999999996,
+  "weight": {
+    "summary": "12 requests • 243.6 KiB",
+    "total": 249398,
+    "image": 89745,
+    "imageCount": 1,
+    "script": 0,
+    "scriptCount": 0,
+    "document": 17491,
+    "font": 117494,
+    "fontCount": 3,
+    "stylesheet": 22580,
+    "stylesheetCount": 5,
+    "thirdParty": 0,
+    "thirdPartyCount": 0
+  },
+  "run": {
+    "number": 1,
+    "total": 1
+  },
+  "sidequests": {
+    "-weight.total": 4,
+    "+weight.total": 4,
+    "-weight.document": 5,
+    "+weight.document": 3,
+    "-weight.script": 1,
+    "+weight.script": 3,
+    "-weight.image": 3,
+    "+weight.image": 3,
+    "-weight.font": 6,
+    "+weight.font": 1,
+    "+weight.fontCount": 1,
+    "-timeToFirstByte": 6,
+    "-totalBlockingTime": 1,
+    "-largestContentfulPaint": 4
+  },
+  "axe": {
+    "passes": 1099,
+    "violations": 2
+  }
+}

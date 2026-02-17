@@ -1,0 +1,51 @@
+headersOrigin = "config"
+redirectsOrigin = "config"
+
+[functions]
+
+[functions."*"]
+
+[[plugins]]
+origin = "config"
+package = "./plugins/keep-data-cache"
+
+[plugins.inputs]
+
+[build]
+publish = "/Users/rrushing/Projects/speedlify/_site"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm run build-production"
+
+[build.environment]
+PUPPETEER_CACHE_DIR = "/opt/build/repo/node_modules/.cache/puppeteer-bin/"
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[headers]]
+for = "/api/*"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[redirects]]
+from = "https://speedlify.netlify.app"
+to = "https://www.speedlify.dev"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]

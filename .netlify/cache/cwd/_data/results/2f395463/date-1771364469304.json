@@ -1,0 +1,66 @@
+{
+  "url": "https://ryan-rushing.com/about/",
+  "requestedUrl": "https://ryan-rushing.com/about/",
+  "timestamp": 1771364584474,
+  "ranks": {
+    "hundos": 5,
+    "performance": 7,
+    "accessibility": 1,
+    "cumulative": 5
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 0.89,
+    "accessibility": 1,
+    "bestPractices": 1,
+    "seo": 0.92,
+    "total": 381
+  },
+  "firstContentfulPaint": 966.75,
+  "speedIndex": 1504.3276440142395,
+  "largestContentfulPaint": 966.75,
+  "totalBlockingTime": 0,
+  "cumulativeLayoutShift": 0.2174648081294104,
+  "timeToInteractive": 966.7500000000001,
+  "maxPotentialFirstInputDelay": 16,
+  "timeToFirstByte": 119.34,
+  "weight": {
+    "summary": "12 requests • 237.6 KiB",
+    "total": 243280,
+    "image": 91542,
+    "imageCount": 1,
+    "script": 0,
+    "scriptCount": 0,
+    "document": 9576,
+    "font": 117494,
+    "fontCount": 3,
+    "stylesheet": 22580,
+    "stylesheetCount": 5,
+    "thirdParty": 0,
+    "thirdPartyCount": 0
+  },
+  "run": {
+    "number": 2,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 3,
+    "+weight.total": 5,
+    "-weight.document": 3,
+    "+weight.document": 5,
+    "-weight.script": 1,
+    "+weight.script": 3,
+    "-weight.image": 4,
+    "+weight.image": 2,
+    "-weight.font": 6,
+    "+weight.font": 1,
+    "+weight.fontCount": 1,
+    "-timeToFirstByte": 4,
+    "-totalBlockingTime": 1,
+    "-largestContentfulPaint": 1
+  },
+  "axe": {
+    "passes": 316,
+    "violations": 1
+  }
+}

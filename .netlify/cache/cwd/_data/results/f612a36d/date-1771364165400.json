@@ -1,0 +1,66 @@
+{
+  "url": "https://ryan-rushing.com/work/inventing-the-broadcat-brand/",
+  "requestedUrl": "https://ryan-rushing.com/work/inventing-the-broadcat-brand/",
+  "timestamp": 1771364238178,
+  "ranks": {
+    "hundos": 4,
+    "performance": 4,
+    "accessibility": 4,
+    "cumulative": 4
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 0.99,
+    "accessibility": 1,
+    "bestPractices": 1,
+    "seo": 0.85,
+    "total": 384
+  },
+  "firstContentfulPaint": 1310.242,
+  "speedIndex": 2180.192823417922,
+  "largestContentfulPaint": 1567.242,
+  "totalBlockingTime": 49,
+  "cumulativeLayoutShift": 0.0004046905071314743,
+  "timeToInteractive": 1582.2420000000002,
+  "maxPotentialFirstInputDelay": 99,
+  "timeToFirstByte": 411.023,
+  "weight": {
+    "summary": "22 requests • 606.6 KiB",
+    "total": 621172,
+    "image": 412251,
+    "imageCount": 10,
+    "script": 0,
+    "scriptCount": 0,
+    "document": 17870,
+    "font": 117467,
+    "fontCount": 3,
+    "stylesheet": 22580,
+    "stylesheetCount": 5,
+    "thirdParty": 0,
+    "thirdPartyCount": 0
+  },
+  "run": {
+    "number": 1,
+    "total": 1
+  },
+  "sidequests": {
+    "-weight.total": 7,
+    "+weight.total": 1,
+    "-weight.document": 6,
+    "+weight.document": 2,
+    "-weight.script": 1,
+    "+weight.script": 3,
+    "-weight.image": 5,
+    "+weight.image": 1,
+    "-weight.font": 4,
+    "+weight.font": 3,
+    "+weight.fontCount": 1,
+    "-timeToFirstByte": 7,
+    "-totalBlockingTime": 2,
+    "-largestContentfulPaint": 5
+  },
+  "axe": {
+    "passes": 1195,
+    "violations": 2
+  }
+}
